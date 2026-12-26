@@ -1,4 +1,4 @@
-# Copyright (c) 2020 D.Damian
+# Copyright (c) 2020-2026 D.Damian
 # Released under the MIT license
 # ************************************************************************************************
 # Developed with Python 3.8.2
