@@ -23,11 +23,5 @@ It will print the result in the shell.
 6. Extract it in the same folder as "Python_open_weather_map_API.py"
 7. Run the "Python_open_weather_map_API.py" with your favorite command line tool (like IDLE or command shell)
 
-
-# Contribution
-Stars and forks are welcomed :)
-
-Cheers!
-
 # License
-Python_open_weather_map_API Copyright © 2020 [Seeker3000](https://github.com/Seeker3000)
+Python_open_weather_map_API Copyright © 2020-2026 [Seeker3000](https://github.com/Seeker3000)
