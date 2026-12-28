@@ -1,6 +1,4 @@
 # Description
-Program: Python_open_weather_map_API.py
-
 This program will use OpenWeatherMap One Call API and obtain the weather data for a city of your choice.
 It will print the result in the shell. 
 
