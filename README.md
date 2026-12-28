@@ -1,12 +1,16 @@
 # Description
-This program uses OpenWeatherMap One Call API and obtains the weather data for a city of your choice.
+
+This program uses OpenWeatherMap One Call API and obtains the weather data for a city of your choice. 
+
 It will print the result in the shell. 
 
 # Used tools
+
 - Python 3.8.2
 - IDLE
 
 # Installation and usage
+
 1. Create a free account and get a free API key from https://openweathermap.org/api
 2. Clone the python script to your local machine using git clone https://github.com/Seeker3000/OpenWeatherMap
 3. Open the file "Python_open_weather_map_API.py" with your favorite file editor and place the key in the 
@@ -17,4 +21,7 @@ It will print the result in the shell.
 7. Run the "Python_open_weather_map_API.py" with your favorite command line tool (like IDLE or command shell)
 
 # License
-Python_open_weather_map_API Copyright © 2020-2026 [Seeker3000](https://github.com/Seeker3000)
+
+MIT License.
+
+Product or corporate names may be registered trademarks or non-registered trademarks and are used only for identification and explanation without intent to infringe.
