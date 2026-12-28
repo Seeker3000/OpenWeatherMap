@@ -24,4 +24,4 @@ It will print the result in the shell.
 
 MIT License.
 
-Product or corporate names may be trademarks or registered trademarks and are used only for identification and explanation without intent to infringe.
+Product or corporate names may be registered trademarks or non-registered trademarks and are used only for identification and explanation without intent to infringe.
