@@ -1,4 +1,4 @@
-# Copyright (c) 2020-2026 D.Damian
+# Copyright (c) 2020-2026 Seeker3000
 # Released under the MIT license
 # ************************************************************************************************
 # Developed with Python 3.8.2
