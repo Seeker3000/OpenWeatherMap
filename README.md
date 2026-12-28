@@ -1,5 +1,5 @@
 # Description
-This program will use OpenWeatherMap One Call API and obtain the weather data for a city of your choice.
+This program uses OpenWeatherMap One Call API and obtains the weather data for a city of your choice.
 It will print the result in the shell. 
 
 # Used tools
