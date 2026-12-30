@@ -2,7 +2,7 @@
 
 This program uses OpenWeatherMap One Call API and obtains the weather data for a city of your choice. 
 
-It will print the result in the shell. 
+It will print the result in the Python shell. 
 
 ## Used tools
 
