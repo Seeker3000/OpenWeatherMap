@@ -21,6 +21,6 @@ It will print the result in the shell.
 7. Run the "Python_open_weather_map_API.py" with your favorite command line tool (like IDLE or command shell)
 
 ## License
-MIT License. See the file '''[LICENSE](LICENSE)''' for more information.
+[MIT License](LICENSE)
 
 Product or corporate names may be registered trademarks or non-registered trademarks and are used only for identification and explanation without intent to infringe.
